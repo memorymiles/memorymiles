@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Packages - Memory Miles | Customized Tour Packages</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2><i class="fas fa-plane"></i> Memory Miles</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                    <li><a href="packages.html" class="nav-link active">Packages</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="booking.html" class="nav-link booking-btn">Book Now</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero packages-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1>Travel <span class="highlight">Packages</span></h1>
+                <p>Discover our carefully crafted travel packages for unforgettable experiences around the world</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>150+</h3>
+                        <span>Packages</span>
+                    </div>
+                    <div class="stat-item">
+                        <h3>4.9★</h3>
+                        <span>Average Rating</span>
+                    </div>
+                    <div class="stat-item">
+                        <h3>24/7</h3>
+                        <span>Support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Package Filters -->
+    <section class="destination-filters">
+        <div class="container">
+            <div class="filter-bar">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search packages...">
+                </div>
+                <div class="filter-group">
+                    <select id="categoryFilter">
+                        <option value="">All Categories</option>
+                        <option value="adventure">Adventure</option>
+                        <option value="cultural">Cultural</option>
+                        <option value="beach">Beach</option>
+                        <option value="luxury">Luxury</option>
+                        <option value="family">Family</option>
+                        <option value="honeymoon">Honeymoon</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <select id="priceFilter">
+                        <option value="">All Prices</option>
+                        <option value="0-1000">Under $1,000</option>
+                        <option value="1000-2000">$1,000 - $2,000</option>
+                        <option value="2000-3000">$2,000 - $3,000</option>
+                        <option value="3000-5000">$3,000 - $5,000</option>
+                        <option value="5000">Above $5,000</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <select id="durationFilter">
+                        <option value="">All Durations</option>
+                        <option value="3-5">3-5 Days</option>
+                        <option value="6-10">6-10 Days</option>
+                        <option value="11-15">11-15 Days</option>
+                        <option value="16">16+ Days</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Packages -->
+    <section class="featured-destinations">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Packages</h2>
+                <p>Our most popular and highly rated travel packages</p>
+            </div>
+            <div class="destinations-grid">
+                <div class="package-card" data-category="honeymoon" data-price="2499" data-duration="7">
+                    <div class="package-image">
+                        <div class="package-price">$2,499</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Bali Honeymoon Paradise</h3>
+                        <p class="package-description">Experience romance in paradise with luxury resorts, private beach dinners, and cultural adventures in beautiful Bali.</p>
+                        <div class="package-details">
+                            <div class="package-detail">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>7 Days / 6 Nights</span>
+                            </div>
+                            <div class="package-detail">
+                                <i class="fas fa-users"></i>
+                                <span>2 People</span>
+                            </div>
+                            <div class="package-detail">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Bali, Indonesia</span>
+                            </div>
+                            <div class="package-detail">
+                                <i class="fas fa-plane"></i>
+                                <span>Flights Included</span>
+                            </div>
+                        </div>
+                        <div class="package-actions">
+                            <a href="booking.html" class="btn primary-btn">Book Now</a>
+                            <div class="package-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span>(4.9/5)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card" data-category="cultural" data-price="1899" data-duration="10">
+                    <div class="package-image destination-2">
+                        <div class="package-price">$1,899</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>European Grand Tour</h3>
+                        <p class="package-description">Discover the rich history and culture of Europe visiting Paris, Rome, Barcelona, and Amsterdam in this comprehensive tour.</p>
+                        <div class="package-details">
+                            <div class="package-detail">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>10 Days / 9 Nights</span>
+                            </div>
+                            <div class="package-detail">
+                                <i class="fas fa-users"></i>
+                                <span>4-15 People</span>
+                            </div>
+                            <div class="package-detail">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>4 European Cities</span>
+                            </div>
+                            <div class="package-detail">
+                                <i class="fas fa-bus"></i>
+                                <span>Transportation Included</span>
+                            </div>
+                        </div>
+                        <div class="package-actions">
+                            <a href="booking.html" class="btn primary-btn">Book Now</a>
+                            <div class="package-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span>(4.8/5)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card" data-category="adventure" data-price="3299" data-duration="12">
+                    <div class="package-image destination-3">
+                        <div class="package-price">$3,299</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>African Safari Adventure</h3>
+                        <p class="package-description">Experience the thrill of African wildlife with luxury safari lodges, game drives, and cultural encounters in Kenya and Tanzania.</p>
+                        <div class="package-details">
+                            <div class="package-detail">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>12 Days / 11 Nights</span>
+                            </div>
+                            <div class="package-detail">
+                                <i class="fas fa-users"></i>
+                                <span>2-8 People</span>
+                            </div>
+                            <div class="package-detail">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Kenya & Tanzania</span>
+                            </div>
+                            <div class="package-detail">
+                                <i class="fas fa-binoculars"></i>
+                                <span>Safari Included</span>
+                            </div>
+                        </div>
+                        <div class="package-actions">
+                            <a href="booking.html" class="btn primary-btn">Book Now</a>
+                            <div class="package-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span>(5.0/5)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card" data-category="luxury" data-price="4999" data-duration="8">
+                    <div class="package-image destination-4">
+                        <div class="package-price">$4,999</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Maldives Luxury Escape</h3>
+                        <p class="package-description">Indulge in ultimate luxury with overwater villas, private yacht excursions, and world-class spa treatments in paradise.</p>
+                        <div class="package-details">
+                            <div class="package-detail">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>8 Days / 7 Nights</span>
+                            </div>
+                            <div class="package-detail">
+                                <i class="fas fa-users"></i>
+                                <span>2 People</span>
+                            </div>
+                            <div class="package-detail">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Maldives</span>
+                            </div>
+                            <div class="package-detail">
+                                <i class="fas fa-spa"></i>
+                                <span>Spa Included</span>
+                            </div>
+                        </div>
+                        <div class="package-actions">
+                            <a href="booking.html" class="btn primary-btn">Book Now</a>
+                            <div class="package-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span>(4.9/5)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card" data-category="family" data-price="1599" data-duration="6">
+                    <div class="package-image">
+                        <div class="package-price">$1,599</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Tokyo Family Adventure</h3>
+                        <p class="package-description">Perfect family fun with visits to Tokyo Disneyland, traditional temples, interactive museums, and kid-friendly activities.</p>
+                        <div class="package-details">
+                            <div class="package-detail">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>6 Days / 5 Nights</span>
+                            </div>
+                            <div class="package-detail">
+                                <i class="fas fa-users"></i>
+                                <span>Family (4)</span>
+                            </div>
+                            <div class="package-detail">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Tokyo, Japan</span>
+                            </div>
+                            <div class="package-detail">
+                                <i class="fas fa-child"></i>
+                                <span>Kid-Friendly</span>
+                            </div>
+                        </div>
+                        <div class="package-actions">
+                            <a href="booking.html" class="btn primary-btn">Book Now</a>
+                            <div class="package-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span>(4.7/5)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card" data-category="beach" data-price="1299" data-duration="5">
+                    <div class="package-image destination-2">
+                        <div class="package-price">$1,299</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Greek Island Hopping</h3>
+                        <p class="package-description">Explore the stunning Greek islands of Santorini, Mykonos, and Paros with beautiful beaches and charming villages.</p>
+                        <div class="package-details">
+                            <div class="package-detail">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>5 Days / 4 Nights</span>
+                            </div>
+                            <div class="package-detail">
+                                <i class="fas fa-users"></i>
+                                <span>2-6 People</span>
+                            </div>
+                            <div class="package-detail">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Greek Islands</span>
+                            </div>
+                            <div class="package-detail">
+                                <i class="fas fa-ship"></i>
+                                <span>Ferry Included</span>
+                            </div>
+                        </div>
+                        <div class="package-actions">
+                            <a href="booking.html" class="btn primary-btn">Book Now</a>
+                            <div class="package-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span>(4.8/5)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Package Categories -->
+    <section class="travel-tips">
+        <div class="container">
+            <div class="section-header">
+                <h2>Package Categories</h2>
+                <p>Find the perfect travel experience that matches your interests</p>
+            </div>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Honeymoon Packages</h3>
+                    <p>Romantic getaways designed for couples with luxury accommodations and intimate experiences.</p>
+                    <a href="#" class="tip-link">Explore Packages <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Adventure Tours</h3>
+                    <p>Thrilling adventures for adrenaline seekers including hiking, safaris, and extreme sports.</p>
+                    <a href="#" class="tip-link">Explore Packages <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Family Vacations</h3>
+                    <p>Fun-filled trips perfect for families with activities suitable for all ages.</p>
+                    <a href="#" class="tip-link">Explore Packages <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>Luxury Escapes</h3>
+                    <p>Premium experiences with 5-star accommodations and exclusive amenities.</p>
+                    <a href="#" class="tip-link">Explore Packages <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                    <h3>Cultural Tours</h3>
+                    <p>Immerse yourself in local culture, history, and traditions with expert guides.</p>
+                    <a href="#" class="tip-link">Explore Packages <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-umbrella-beach"></i>
+                    </div>
+                    <h3>Beach Getaways</h3>
+                    <p>Relax and unwind on pristine beaches with crystal-clear waters and tropical vibes.</p>
+                    <a href="#" class="tip-link">Explore Packages <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Our Packages -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Our Packages?</h2>
+                <p>We go above and beyond to ensure your travel experience is perfect</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>All-Inclusive Packages</h3>
+                    <p>Everything included from flights and accommodation to meals and activities for a hassle-free experience.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Expert Local Guides</h3>
+                    <p>Professional guides with deep local knowledge to enhance your cultural understanding.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>Personalized Service</h3>
+                    <p>Customized packages tailored to your preferences, interests, and travel style.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-check"></i>
+                    </div>
+                    <h3>Best Price Guarantee</h3>
+                    <p>We offer competitive prices with no hidden fees and a best price guarantee.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Get Exclusive Package Deals</h2>
+                    <p>Subscribe to receive special offers and early access to our newest travel packages.</p>
+                </div>
+                <div class="newsletter-form">
+                    <form id="newsletterForm">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn primary-btn">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-plane"></i> Memory Miles</h3>
+                    <p>Creating unforgettable travel experiences and memories that last a lifetime. Your journey begins with us.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="packages.html">Travel Packages</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Custom Tours</a></li>
+                        <li><a href="services.html">Hotel Booking</a></li>
+                        <li><a href="services.html">Flight Tickets</a></li>
+                        <li><a href="services.html">Travel Insurance</a></li>
+                        <li><a href="services.html">Visa Assistance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Travel Street, Adventure City, AC 12345</p>
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@memorymiles.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Memory Miles. All rights reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

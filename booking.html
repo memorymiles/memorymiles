@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Trip - Memory Miles | Start Your Adventure</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2><i class="fas fa-plane"></i> Memory Miles</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                    <li><a href="packages.html" class="nav-link">Packages</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="booking.html" class="nav-link booking-btn active">Book Now</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero booking-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1>Book Your <span class="highlight">Dream Trip</span></h1>
+                <p>Start your journey with us. Fill out the form below and our travel experts will create a personalized itinerary just for you</p>
+                <div class="booking-steps">
+                    <div class="booking-step active">
+                        <i class="fas fa-edit"></i>
+                        <span>1. Details</span>
+                    </div>
+                    <div class="booking-step">
+                        <i class="fas fa-search"></i>
+                        <span>2. Review</span>
+                    </div>
+                    <div class="booking-step">
+                        <i class="fas fa-check"></i>
+                        <span>3. Confirm</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="all-destinations">
+        <div class="container">
+            <div class="section-header">
+                <h2>Tell Us About Your Dream Trip</h2>
+                <p>The more details you provide, the better we can customize your perfect journey</p>
+            </div>
+            <div class="contact-form">
+                <form id="bookingForm">
+                    <!-- Personal Information -->
+                    <div style="background: var(--light-pink); padding: 1.5rem; border-radius: 15px; margin-bottom: 2rem;">
+                        <h3 style="color: var(--text-dark); margin-bottom: 1rem; font-size: 1.3rem;"><i class="fas fa-user"></i> Personal Information</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="country">Country of Residence *</label>
+                                <select id="country" name="country" required>
+                                    <option value="">Select your country</option>
+                                    <option value="US">United States</option>
+                                    <option value="CA">Canada</option>
+                                    <option value="UK">United Kingdom</option>
+                                    <option value="AU">Australia</option>
+                                    <option value="DE">Germany</option>
+                                    <option value="FR">France</option>
+                                    <option value="JP">Japan</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="age">Age Group</label>
+                                <select id="age" name="age">
+                                    <option value="">Select age group</option>
+                                    <option value="18-25">18-25</option>
+                                    <option value="26-35">26-35</option>
+                                    <option value="36-45">36-45</option>
+                                    <option value="46-55">46-55</option>
+                                    <option value="56-65">56-65</option>
+                                    <option value="65+">65+</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Trip Details -->
+                    <div style="background: var(--light-blue); padding: 1.5rem; border-radius: 15px; margin-bottom: 2rem;">
+                        <h3 style="color: var(--text-dark); margin-bottom: 1rem; font-size: 1.3rem;"><i class="fas fa-map-marker-alt"></i> Trip Details</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="destination">Preferred Destination *</label>
+                                <select id="destination" name="destination" required>
+                                    <option value="">Select destination</option>
+                                    <option value="bali">Bali, Indonesia</option>
+                                    <option value="paris">Paris, France</option>
+                                    <option value="tokyo">Tokyo, Japan</option>
+                                    <option value="santorini">Santorini, Greece</option>
+                                    <option value="maldives">Maldives</option>
+                                    <option value="london">London, UK</option>
+                                    <option value="newyork">New York, USA</option>
+                                    <option value="safari">African Safari</option>
+                                    <option value="multiple">Multiple Destinations</option>
+                                    <option value="surprise">Surprise Me!</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="travelers">Number of Travelers *</label>
+                                <select id="travelers" name="travelers" required>
+                                    <option value="">Select travelers</option>
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 People</option>
+                                    <option value="3">3 People</option>
+                                    <option value="4">4 People</option>
+                                    <option value="5">5 People</option>
+                                    <option value="6+">6+ People</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="checkin">Departure Date *</label>
+                                <input type="date" id="checkin" name="checkin" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="checkout">Return Date</label>
+                                <input type="date" id="checkout" name="checkout">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="duration">Trip Duration *</label>
+                                <select id="duration" name="duration" required>
+                                    <option value="">Select duration</option>
+                                    <option value="3-5">3-5 Days</option>
+                                    <option value="6-8">6-8 Days</option>
+                                    <option value="9-12">9-12 Days</option>
+                                    <option value="13-16">13-16 Days</option>
+                                    <option value="17+">17+ Days</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="budget">Budget Range (USD) *</label>
+                                <select id="budget" name="budget" required>
+                                    <option value="">Select budget</option>
+                                    <option value="1000">Under $1,000</option>
+                                    <option value="1000-2500">$1,000 - $2,500</option>
+                                    <option value="2500-5000">$2,500 - $5,000</option>
+                                    <option value="5000-10000">$5,000 - $10,000</option>
+                                    <option value="10000+">$10,000+</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Travel Preferences -->
+                    <div style="background: var(--light-green); padding: 1.5rem; border-radius: 15px; margin-bottom: 2rem;">
+                        <h3 style="color: var(--text-dark); margin-bottom: 1rem; font-size: 1.3rem;"><i class="fas fa-heart"></i> Travel Preferences</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="travelStyle">Travel Style *</label>
+                                <select id="travelStyle" name="travelStyle" required>
+                                    <option value="">Select style</option>
+                                    <option value="luxury">Luxury & Comfort</option>
+                                    <option value="adventure">Adventure & Activities</option>
+                                    <option value="cultural">Cultural & Historical</option>
+                                    <option value="relaxation">Relaxation & Beach</option>
+                                    <option value="family">Family-Friendly</option>
+                                    <option value="romantic">Romantic Getaway</option>
+                                    <option value="budget">Budget-Conscious</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="accommodation">Accommodation Preference</label>
+                                <select id="accommodation" name="accommodation">
+                                    <option value="">Select preference</option>
+                                    <option value="5star">5-Star Hotels</option>
+                                    <option value="4star">4-Star Hotels</option>
+                                    <option value="boutique">Boutique Hotels</option>
+                                    <option value="resort">All-Inclusive Resorts</option>
+                                    <option value="villa">Private Villas</option>
+                                    <option value="bnb">B&B / Local Stays</option>
+                                    <option value="mixed">Mix of Options</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>What interests you most? (Select all that apply)</label>
+                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 0.5rem;">
+                                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox" name="interests" value="sightseeing">
+                                    <span>Sightseeing & Landmarks</span>
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox" name="interests" value="food">
+                                    <span>Food & Culinary</span>
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox" name="interests" value="adventure">
+                                    <span>Adventure Sports</span>
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox" name="interests" value="culture">
+                                    <span>Culture & Arts</span>
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox" name="interests" value="nature">
+                                    <span>Nature & Wildlife</span>
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox" name="interests" value="shopping">
+                                    <span>Shopping</span>
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox" name="interests" value="nightlife">
+                                    <span>Nightlife</span>
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox" name="interests" value="photography">
+                                    <span>Photography</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="pace">Travel Pace</label>
+                            <select id="pace" name="pace">
+                                <option value="">Select pace</option>
+                                <option value="fast">Fast-paced (See everything)</option>
+                                <option value="moderate">Moderate (Balanced itinerary)</option>
+                                <option value="slow">Slow & Relaxed (Take it easy)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Additional Services -->
+                    <div style="background: var(--light-yellow); padding: 1.5rem; border-radius: 15px; margin-bottom: 2rem;">
+                        <h3 style="color: var(--text-dark); margin-bottom: 1rem; font-size: 1.3rem;"><i class="fas fa-concierge-bell"></i> Additional Services</h3>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem;">
+                            <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <input type="checkbox" name="services" value="flights">
+                                <span>Flight Booking</span>
+                            </label>
+                            <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <input type="checkbox" name="services" value="insurance">
+                                <span>Travel Insurance</span>
+                            </label>
+                            <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <input type="checkbox" name="services" value="visa">
+                                <span>Visa Assistance</span>
+                            </label>
+                            <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <input type="checkbox" name="services" value="transport">
+                                <span>Ground Transportation</span>
+                            </label>
+                            <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <input type="checkbox" name="services" value="guide">
+                                <span>Private Guide</span>
+                            </label>
+                            <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <input type="checkbox" name="services" value="photography">
+                                <span>Photography Service</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Special Requests -->
+                    <div class="form-group">
+                        <label for="specialRequests">Special Requests or Additional Information</label>
+                        <textarea id="specialRequests" name="specialRequests" rows="4" placeholder="Tell us about any special occasions, dietary restrictions, accessibility needs, or specific requests..."></textarea>
+                    </div>
+
+                    <!-- Terms and Submit -->
+                    <div class="form-group">
+                        <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                            <input type="checkbox" required>
+                            <span>I agree to the <a href="privacy.html" style="color: var(--primary-color);">Privacy Policy</a> and <a href="terms.html" style="color: var(--primary-color);">Terms of Service</a></span>
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                            <input type="checkbox" name="newsletter">
+                            <span>Subscribe to our newsletter for travel tips and exclusive offers</span>
+                        </label>
+                    </div>
+
+                    <div class="form-group" style="text-align: center; margin-top: 2rem;">
+                        <button type="submit" class="btn primary-btn" style="padding: 1rem 3rem; font-size: 1.1rem;">
+                            <i class="fas fa-paper-plane"></i> Submit Booking Request
+                        </button>
+                        <p style="margin-top: 1rem; color: var(--text-light); font-size: 0.9rem;">
+                            * We'll contact you within 24 hours with a personalized quote and itinerary
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Book With Us -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Book With Memory Miles?</h2>
+                <p>Your peace of mind is our priority</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3>No Booking Fees</h3>
+                    <p>No hidden charges or booking fees. Pay only for your travel experiences and services.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-undo"></i>
+                    </div>
+                    <h3>Flexible Cancellation</h3>
+                    <p>Flexible cancellation policies on most bookings with full refund options available.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-check"></i>
+                    </div>
+                    <h3>Secure Payment</h3>
+                    <p>Your payment information is protected with industry-leading security measures.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock assistance before, during, and after your trip for complete peace of mind.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Support -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Need Help With Your Booking?</h2>
+                    <p>Our travel experts are here to assist you with any questions or special requirements.</p>
+                </div>
+                <div class="newsletter-form">
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
+                        <a href="contact.html" class="btn primary-btn">Contact Us</a>
+                        <a href="tel:+15551234567" class="btn secondary-btn" style="background: white; color: #667eea; border: 2px solid white;">Call: (555) 123-4567</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-plane"></i> Memory Miles</h3>
+                    <p>Creating unforgettable travel experiences and memories that last a lifetime. Your journey begins with us.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="packages.html">Travel Packages</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Custom Tours</a></li>
+                        <li><a href="services.html">Hotel Booking</a></li>
+                        <li><a href="services.html">Flight Tickets</a></li>
+                        <li><a href="services.html">Travel Insurance</a></li>
+                        <li><a href="services.html">Visa Assistance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Travel Street, Adventure City, AC 12345</p>
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@memorymiles.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Memory Miles. All rights reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
